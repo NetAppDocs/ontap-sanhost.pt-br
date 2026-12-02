@@ -28,11 +28,6 @@ Os recursos suportados para configuração de host com NVMe over Fabrics (NVMe-o
 | 9.16.1 ou posterior 
 
 
-| A partir do Oracle Linux 9.6, nvme suporta a política de i/o "queue-depth" e está habilitado como opção padrão.  a| 
-9.6 ou posterior
-| 9.10.1 ou posterior 
-
-
 | A autenticação segura em banda é suportada via NVMe/TCP entre um host Oracle Linux e um controlador ONTAP.  a| 
 9.4 ou posterior
 | 9.12.1 ou posterior 
