@@ -23,9 +23,9 @@ Os recursos suportados para configuração de host com NVMe over Fabrics (NVMe-o
 | Recurso | versão do host SUSE Linux Enterprise Server | Versão ONTAP 
 
 
-| NVMe/FC e NVMe/TCP relatam todos os caminhos otimizados em sistemas ASA r2  a| 
+| NVMe/FC e NVMe/TCP relatam todos os caminhos otimizados com a flag san-multipathing ativo-ativo da SVM  a| 
 16
-| 9.16.1 ou posterior 
+| 9.19.1 ou posterior 
 
 
 | A criptografia Transport Layer Security (TLS) 1.3 é compatível com NVMe/TCP.  a| 
@@ -33,7 +33,7 @@ Os recursos suportados para configuração de host com NVMe over Fabrics (NVMe-o
 | 9.16.1 ou posterior 
 
 
-| A autenticação segura em banda é suportada via NVMe/TCP entre um host RHEL e um controlador ONTAP.  a| 
+| A autenticação segura in-band é compatível via NVMe/TCP entre um host SUSE Linux Enterprise Server e um controlador ONTAP  a| 
 15 SP4 ou posterior
 | 9.12.1 ou posterior 
 
@@ -94,4 +94,5 @@ NOTE: Para obter detalhes sobre as configurações suportadas, consulte olink:ht
 .Informações relacionadas
 * link:https://docs.netapp.com/us-en/asa-r2/index.html["Saiba mais sobre os sistemas ASA r2"^]
 * link:https://docs.netapp.com/us-en/ontap/san-admin/start-nvme-fc-service-svm-task.html["Aprenda sobre como gerenciar protocolos NVMe"^]
+* link:https://docs.netapp.com/us-en/ontap/san-admin/multipath-automatic-lif-failover-support.html#san-supported-multipath-configurations["Suporte do ONTAP para multipathing SAN e failover automático de LIF"^]
 
