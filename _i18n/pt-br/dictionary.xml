@@ -49,7 +49,6 @@
   <block id="e12372d6121f335ab4e6eea4bc8f1e6f" category="list-text">RetryCount: *6*</block>
   <block id="54120b80a0abdcd4af10bf272d08459d" category="list-text">RetryInterval: *1*</block>
   <block id="85becc53ef98b63dce1fc3e1b356bd02" category="list-text">PDORemovedPeriod: *130*</block>
-  <block id="a0ae59a68ecc7cb46a13fb68c3b08410" category="list-text">Selecione a Política MPIO *Round Robin with Subset*.</block>
   <block id="2dca3dab4f027df43c5e5409a002b806" category="list-text">Altere os valores do registo:</block>
   <block id="7d182740e5fe1d15ec7f97f69178b4a8" category="list-text">Em cada uma das portas do iniciador HBA, defina os seguintes parâmetros do controlador HBA:</block>
   <block id="1d71ea83cceb2b7470e1c54838adb506" category="list-text">EnableNVMe: 1</block>
@@ -1129,26 +1128,20 @@
   <block id="70cefc9a608dc188dd16deb1397a1529" category="cell">Quando o suporte MPIO é especificado e o seu servidor é Windows Server 2016, 2012 R2, 2012, 2008 R2 ou 2008, exceto se o Data ONTAP DSM for detetado</block>
   <block id="28c4a2aff9dab89964d88a9594119baa" category="cell">Quando o servidor é Windows Server 2016, 2012 R2, 2012, 2008 R2 ou 2008</block>
   <block id="e240b4a9acf4df1925780394d9f14be9" category="doc">Configurar o Windows Server 2025 com NVMe/FC para ONTAP</block>
-  <block id="1332a2397f4fcbb21e78a6e3c713af4b" category="paragraph">Você pode configurar o NVMe em Fibre Channel (NVMe/FC) em hosts que executam o Windows Server 2025 para operação com LUNs ONTAP.</block>
   <block id="936aa4aa59385428bc622db0d7601422" category="paragraph">Você pode usar o suporte a seguir com a configuração de host NVMe/FC para Windows 2025. Você também deve rever as limitações conhecidas antes de iniciar o processo de configuração.</block>
   <block id="1e6b2c27b558cd0699ca10f52adf7cee" category="paragraph">A partir do ONTAP 9.10.1, o NVMe/FC é compatível com o Windows Server 2025.</block>
   <block id="62dc47abb3bb749d8074640021c80245" category="admonition">A Broadcom envia um driver externo para Windows NVMe/FC que é um driver SCSI ⇄ NVMe translacional e não um verdadeiro driver NVMe/FC. A sobrecarga translacional não afeta necessariamente o desempenho, mas nega os benefícios de desempenho do NVMe/FC. Como resultado, a performance de NVMe/FC e FCP é a mesma em servidores Windows, ao contrário de outros sistemas operacionais, como o Linux, em que a performance de NVMe/FC é significativamente melhor do que a do FCP.</block>
   <block id="9d955c40c223a3d99336abaa0005165e" category="section-title">Configure o adaptador Broadcom FC</block>
   <block id="2fe841686078dd687f3a792667f8b956" category="section-title">Ative o MPIO para dispositivos NVMe</block>
   <block id="72da748d73a42a301641d8386d5ccd84" category="section-title">Valide a configuração NVMe/FC</block>
-  <block id="e37b1cc77523d8fdebbd8a906862a304" category="summary">Você pode configurar o NVMe em Fibre Channel (NVMe/FC) em hosts que executam o Windows Server 2012 R2 para operação com LUNs ONTAP.</block>
   <block id="2a4f572bfb226597f119fc014a2027e6" category="doc">Configurar o Windows Server 2012 R2 com NVMe/FC para ONTAP</block>
   <block id="38e75942057e2acd088cefeb91d3a25a" category="paragraph">Você pode usar o suporte a seguir com a configuração de host NVMe/FC para Windows 2012 R2. Você também deve rever as limitações conhecidas antes de iniciar o processo de configuração.</block>
   <block id="384913c95b694411ecc97e52c4fd81b1" category="paragraph">A partir do ONTAP 9,7, o NVMe/FC é compatível com o Windows Server 2012 R2.</block>
-  <block id="0a75cdec971ef2b5a936bbfb76129003" category="summary">Você pode configurar o NVMe em Fibre Channel (NVMe/FC) em hosts que executam o Windows Server 2016 para operação com LUNs ONTAP.</block>
   <block id="2c3cd86c61fa3a40802b9cbd9aa1b264" category="doc">Configurar o Windows Server 2016 com NVMe/FC para ONTAP</block>
   <block id="918da7d62848f1cca68a95a4cb9f048c" category="paragraph">Você pode usar o suporte a seguir com a configuração de host NVMe/FC para Windows 2016. Você também deve rever as limitações conhecidas antes de iniciar o processo de configuração.</block>
   <block id="a6c8aa67eaefff3cc4467e31bae8b830" category="paragraph">A partir do ONTAP 9,7, o NVMe/FC é compatível com o Windows Server 2016.</block>
-  <block id="70a766ab0540f0ab26e0e875bd8d36f6" category="summary">Você pode configurar o NVMe em Fibre Channel (NVMe/FC) em hosts que executam o Windows Server 2019 para operação com LUNs ONTAP.</block>
-  <block id="f679945e06867d32db47f57ecd2d5d4b" category="paragraph">Você pode configurar o NVMe em Fibre Channel (NVMe/FC) em hosts que executam o Windows Server 2019 para operação com LUNs ONTAP.</block>
   <block id="b7f4c93fc041774be908c564dd8dfa10" category="paragraph">Você pode usar o suporte a seguir com a configuração de host NVMe/FC para Windows 2019. Você também deve rever as limitações conhecidas antes de iniciar o processo de configuração.</block>
   <block id="99d2934d97078624f5f6051de1b097cf" category="paragraph">A partir do ONTAP 9,7, o NVMe/FC é compatível com o Windows Server 2019.</block>
-  <block id="19a23d4f4a4ea3d0f3bb4d9585dd09f4" category="summary">Você pode configurar o NVMe em Fibre Channel (NVMe/FC) em hosts que executam o Windows Server 2022 para operação com LUNs ONTAP.</block>
   <block id="15959231e0ffc0cb978f1a4a3578f42b" category="doc">Configurar o Windows Server 2022 com NVMe/FC para ONTAP</block>
   <block id="a94e07a9fc4da4898bb19865e9811596" category="paragraph">Você pode usar o suporte a seguir com a configuração de host NVMe/FC para Windows 2022. Você também deve rever as limitações conhecidas antes de iniciar o processo de configuração.</block>
   <block id="446a12d919c8ace091d69571c8964509" category="paragraph">A partir do ONTAP 9,7, o NVMe/FC é compatível com o Windows Server 2022.</block>
@@ -1782,7 +1775,6 @@
   <block id="55b681d5bd903c1879888f64f2c2071a" category="paragraph">O protocolo NVMe/TCP não suporta a operação de conexão automática.  Em vez disso, você pode descobrir os subsistemas e namespaces NVMe/TCP executando o NVMe/TCP<block ref="b640a0ce465fa2a4150c36b305c1c11b" prefix=" " category="inline-code"></block> ou<block ref="d2cdac60ef2245cec13c7ecfb5c3b376" prefix=" " category="inline-code"></block> operações manualmente.</block>
   <block id="0e16c4ea2d6c980325dad5dad20b303f" category="list-text">Verifique se a porta do iniciador pode obter os dados da página de log de descoberta nos LIFs NVMe/TCP suportados:</block>
   <block id="c66e8f141f367b0a5a1d201cc49ccc72" category="paragraph">O ONTAP relata um Tamanho Máximo de Transferência de Dados (MDTS) de 8 nos dados do Controlador de Identificação.  Isso significa que o tamanho máximo da solicitação de E/S pode ser de até 1 MB.  Para emitir solicitações de E/S de tamanho 1 MB para um host Broadcom NVMe/FC, você deve aumentar o<block ref="0de495b1d3c13e53ae08556231d825b9" prefix=" " category="inline-code"></block> valor do<block ref="63a7cb7a86eb0c84641936943496afaf" prefix=" " category="inline-code"></block> parâmetro para 256 do valor padrão de 64.</block>
-  <block id="cfa5b6e557299c1ae7c635f08785f365" category="paragraph">Os hosts Red Hat Enterprise Linux (RHEL) oferecem suporte aos protocolos NVMe sobre Fibre Channel (NVMe/FC) e NVMe sobre TCP (NVMe/TCP) com acesso assimétrico ao namespace (ANA).  O ANA fornece funcionalidade de múltiplos caminhos equivalente ao acesso de unidade lógica assimétrica (ALUA) em ambientes iSCSI e FCP.</block>
   <block id="e8584093909cb01d1e4390beaad82a5f" category="paragraph">O<block ref="0578ea8f8272d56d0053a8f2cddaf7f4" prefix=" " category="inline-code"></block> e<block ref="fbbb90e94554669f250473b3b15ddd4e" prefix=" " category="inline-code"></block> serviços de inicialização incluídos no NVMe/FC<block ref="e1667929105bf030b9f367fc21f8d216" prefix=" " category="inline-code"></block> Os pacotes são ativados automaticamente quando o sistema é inicializado.</block>
   <block id="b0e0bd8207ba62457f58c3e06f3f7bec" category="section-title">Suporte e recursos do ONTAP</block>
   <block id="3b2a75ebc087c7f3c4fa9ac0e2a92ebe" category="cell">Versão ONTAP</block>
@@ -1825,7 +1817,6 @@
   <block id="a280834ebf64082d80348b8606fd1022" category="paragraph">Os utilitários de host do Windows são um conjunto de programas de software com documentação que permitem conectar computadores host a discos virtuais (LUNs) em um SAN NetApp .  A NetApp recomenda baixar e instalar os utilitários de host do Windows mais recentes para dar suporte ao gerenciamento de LUNs do ONTAP e ajudar o suporte técnico a coletar dados de configuração.</block>
   <block id="0dbfca139f278e370070260ca86e7bea" category="paragraph">Para obter informações sobre a configuração e instalação dos utilitários do host Windows, consulte o<block ref="0030a0ca2c8a5e3c1ffa16a150ed65f9" category="inline-link-macro-rx"></block> documente e selecione o procedimento de instalação para a sua versão do Windows Host Utilities.</block>
   <block id="a3a87f35eaec11e7cfdeaa926efcea3e" category="doc">Configure o Windows Server 2025 para FCP e iSCSI com armazenamento ONTAP.</block>
-  <block id="be19d16101f490dcf123445eaace114d" category="paragraph">Os utilitários de host do Windows são um conjunto de programas de software com documentação que permite conectar hosts Windows a discos virtuais (LUNs) em um SAN NetApp .  Ao instalar os Utilitários de Host do Windows em um host Windows Server 2025, você pode usá-los para ajudar a gerenciar operações de protocolo FCP e iSCSI com LUNs ONTAP . .</block>
   <block id="198324955fafd67306806495fdc17bc3" category="section-title">Etapa 2: Instale as correções do Windows</block>
   <block id="6ddbd1366aa70807a114ac035548f288" category="summary">Instale os Utilitários de Host do Windows em um host Windows Server 2012 R2 para ajudar no gerenciamento das operações dos protocolos FCP e iSCSI com LUNs ONTAP .</block>
   <block id="0fa7328b9e38e8818cb96154139fd901" category="doc">Configurar o Windows Server 2012 R2 para FCP e iSCSI com armazenamento ONTAP</block>
@@ -1840,7 +1831,6 @@
   <block id="67205e91e6dec7087076a981693046ea" category="summary">Instale os Utilitários de Host do Windows em um host Windows Server 2022 para ajudar no gerenciamento das operações dos protocolos FCP e iSCSI com LUNs ONTAP .</block>
   <block id="c837c9f198826f442b66f894573d645a" category="doc">Configure o Windows Server 2022 para FCP e iSCSI com armazenamento ONTAP.</block>
   <block id="5ace3cca365ccbdb8f0e3d9f7ad3cbc4" category="paragraph">Os utilitários de host do Windows permitem conectar hosts Windows a discos virtuais (LUNs) em um SAN NetApp .  Instale os Utilitários de Host do Windows em um host Windows Server 2022 para ajudar no gerenciamento das operações dos protocolos FCP e iSCSI com LUNs ONTAP .</block>
-  <block id="389fe84231bcd8fc6a6af990aeeab91b" category="summary">Configuração de host NVMe/FC para Windows Server 2025 com ONTAP.</block>
   <block id="97bff5b54b533dc2b2bd6dbc939719f5" category="summary">Instale os utilitários do host Linux em um host CentOS 8.x para gerenciar operações de protocolo FCP e iSCSI com LUNs ONTAP .</block>
   <block id="f41f106fe6317bf1fffbc4d33580f3d8" category="doc">Configure o CentOS 8.x para FCP e iSCSI para armazenamento ONTAP.</block>
   <block id="cf833d77734e30b1539d8f93f0b110b0" category="paragraph">O software Linux Host Utilities fornece ferramentas de gerenciamento e diagnóstico para hosts Linux conectados ao armazenamento ONTAP . Ao instalar os utilitários de host Linux em um host CentOS 8.x, você pode usá-los para gerenciar operações de protocolo FCP e iSCSI com LUNs ONTAP .</block>
@@ -2371,11 +2361,6 @@
   <block id="729803330c2c3ddc5602fa6a32ed6680" category="paragraph">O exemplo de saída a seguir mostra um namespace hospedado em um controlador ONTAP de dois nós para sistemas AFF, FAS e ASA e sistema ASA r2 com NVMe/FC.</block>
   <block id="457f54f6cefd10b25a3bedd3ee0e4fa3" category="example-title">Exibir exemplos de saída de AFF, FAS e ASA</block>
   <block id="4cbc3c8523dd8f70db284b7defb44454" category="paragraph">O exemplo de saída a seguir mostra um namespace hospedado em um controlador ONTAP de dois nós para sistemas AFF, FAS e ASA e sistemas ASA r2 com NVMe/TCP.</block>
-  <block id="152a219de178a3ca66329209f7ce7693" category="list-title">Alterações na política de E/S para as versões do RHEL 9.x</block>
-  <block id="d50e8e44ca2747cb58745bf834bda611" category="list-text">A partir do RHEL 9.7, a política de E/S padrão é queue-depth.</block>
-  <block id="46a4bf76409792ef5635ae3fa7be3eca" category="list-text">No RHEL 9.6, o round-robin é a iopolicy padrão, mas queue-depth está disponível como uma opção configurável.</block>
-  <block id="b57931aaf40ed5847b49ce94e37ba2f9" category="list-text">Antes do RHEL 9.6, round-robin era a única política de E/S NVMe-oF suportada.</block>
-  <block id="199f707ebb9eba2ff990f4e6b8a03a49" category="paragraph">Se você estiver usando o RHEL 9.6 e quiser alterar a política de E/S para <block ref="f63d19812a9885e12a84d9c2748b701f" prefix=" " category="inline-code"></block>, modifique o arquivo de regras do udev da seguinte forma:</block>
   <block id="88694bea2b4bb7ab31183cf89c0abc9a" category="open-title">Host Oracle Linux</block>
   <block id="d62485a7a064d77caa624ec7d9c16f56" category="paragraph">Para garantir que o multipathing esteja configurado corretamente para o seu host, verifique se <block ref="dd5ff67ba72768d33f75e645aa2b8e56" prefix=" " category="inline-code"></block> está definido e se as configurações recomendadas pela NetApp estão configuradas para seus LUNs ONTAP.</block>
   <block id="8f398c60279f151c939d64302e2a552a" category="paragraph">*Configuração do ASA*</block>
@@ -2423,7 +2408,6 @@
   <block id="ea569ff3bb61f79534f9c5695e9f2ba5" category="list-text">Na primeira vez que você configurar o multipath, talvez seja necessário ativar e iniciar os serviços de multipath para carregar as configurações recomendadas:</block>
   <block id="56571ab49f1dbbf252bb35616e87d98c" category="paragraph">Se o seu host estiver conectado a LUNs de outros fornecedores e qualquer uma das configurações de parâmetros de multipath estiver sobrescrita, você precisa corrigi-las modificando uma seção existente ou adicionando uma nova seção no arquivo <block ref="75e4fe3614f22a29e01e641985631179" prefix=" " category="inline-code"></block> que se aplique especificamente às LUNs ONTAP. Você precisa rolar para baixo no arquivo para revisar as alterações que se aplicam ao seu host. Se você não corrigir os parâmetros, as LUNs ONTAP podem não funcionar como esperado.</block>
   <block id="59b5348a7567441239c202a92900a372" category="paragraph">Se o seu host estiver conectado a LUNs de outros fornecedores e qualquer uma das configurações de parâmetros de multipath estiver sobrescrita, você precisa corrigi-las modificando uma seção existente ou adicionando uma nova seção no arquivo <block ref="9ac80d53ede05256c28cf9e043eb423c" prefix=" " category="inline-code"></block> que se aplique especificamente às LUNs ONTAP. Você precisa rolar para baixo no arquivo para revisar as alterações que se aplicam ao seu host. Se você não corrigir os parâmetros, as LUNs ONTAP podem não funcionar como esperado.</block>
-  <block id="ff77ba7bf94da41f58968cd6238bef1b" category="admonition">A política MPIO recomendada é Round Robin com Subset.</block>
   <block id="93499fb92b162d002d9b600c8e5d0fc9" category="example-title">Mostrar exemplo de CLI</block>
   <block id="ba15363da34b1cb74efc52c7595d9fcc" category="example-title">Mostrar exemplo de interface do usuário</block>
   <block id="9a10cb01a5cb2622f636682b5ef50282" category="summary">Instale os utilitários do host Linux em um host Ubuntu 26.04 para gerenciar operações de protocolo FCP e iSCSI com LUNs ONTAP.</block>
@@ -2552,4 +2536,29 @@
   <block id="a315ccd727ffbde312726035e4853e66" category="paragraph">A autenticação segura em banda é suportada via NVMe/TCP entre um host SUSE Linux Enterprise Server 16.x e um controlador ONTAP.</block>
   <block id="53b30fb2a53347506bcf15df58e19509" category="list-text">Verifique o<block ref="0abba4c229dffedc73be0d420eaa0f83" prefix=" " category="inline-code"></block>:</block>
   <block id="c2a9eb2dd2516a26672215ea93acb379" category="list-text">Verifique a conexão TLS com o subsistema ONTAP especificado:</block>
+  <block id="1d090f0f7c0546025df18295c65d58fa" category="paragraph">Os hosts Red Hat Enterprise Linux (RHEL) suportam os protocolos NVMe sobre Fibre Channel (NVMe/FC) e NVMe sobre TCP (NVMe/TCP) com Acesso Assimétrico ao Namespace (ANA). O ANA fornece funcionalidade de multipathing equivalente ao acesso assimétrico à unidade lógica (ALUA) em ambientes iSCSI e FCP.</block>
+  <block id="9cae67a7cd42c852bb849799aa22f930" category="list-text">Selecione a política MPIO *Least Queue Depth*.</block>
+  <block id="48f410af916215d2a2be0bd124a643e8" category="admonition">A política de MPIO recomendada é Least Queue Depth.</block>
+  <block id="08d76a09b5d6a283d141ae9065966397" category="paragraph">Os Windows Host Utilities são um conjunto de programas de software com documentação que permite conectar hosts Windows a discos virtuais (LUNs) em uma SAN NetApp. Ao instalar os Windows Host Utilities em um host Windows Server 2025, você pode usar os Host Utilities para ajudar a gerenciar operações dos protocolos FCP e iSCSI com LUNs do ONTAP.</block>
+  <block id="091aed91692a04ce6ad0541839b02947" category="list-title">Alterações em iopolicy para as versões do RHEL 9.x:</block>
+  <block id="0707cd8ba3d3eaf819e8cb5934d1406b" category="list-text">A partir do RHEL 9.7, a iopolicy padrão é<block ref="f63d19812a9885e12a84d9c2748b701f" prefix=" " category="inline-code"></block>.</block>
+  <block id="6dd1215fca272f169697bf6c34408569" category="list-text">No RHEL 9.6,<block ref="7b6d85eaafedeee6d733437bf856da7e" prefix=" " category="inline-code"></block> é a política de E/S padrão, mas<block ref="f63d19812a9885e12a84d9c2748b701f" prefix=" " category="inline-code"></block> está disponível como uma opção configurável.</block>
+  <block id="881bb0b6f19cdea881df751a0438eda9" category="list-text">Para o RHEL 9.5 e versões anteriores,<block ref="7b6d85eaafedeee6d733437bf856da7e" prefix=" " category="inline-code"></block> é a única iopolicy NVMe-oF compatível.</block>
+  <block id="787d38a4828e7d81406b81de37454b5d" category="list-text">Localize a linha que define a iopolicy para o controlador ONTAP da NetApp:</block>
+  <block id="83f639872ecd3f6ff088a3c5a0c37b60" category="listing-title">RHEL 9.7 e versões posteriores</block>
+  <block id="a9f38f5835506e466e6cbf39f39962fc" category="listing-title">RHEL 9.6 e versões anteriores</block>
+  <block id="f2fdbd48c8100825751c97772887c09d" category="admonition">A política de E/S padrão para o RHEL 9.7 e versões posteriores é<block ref="f63d19812a9885e12a84d9c2748b701f" prefix=" " category="inline-code"></block>. A política de E/S padrão para o RHEL 9.6 e versões anteriores é<block ref="7b6d85eaafedeee6d733437bf856da7e" prefix=" " category="inline-code"></block>.</block>
+  <block id="85d0035119448ae71f110026a0f71dc6" category="list-text">Modifique a regra:</block>
+  <block id="6b355a1164829357de6bbac5d9fcabf5" category="paragraph">Alterar<block ref="f63d19812a9885e12a84d9c2748b701f" prefix=" " category="inline-code"></block> para<block ref="7b6d85eaafedeee6d733437bf856da7e" prefix=" " category="inline-code"></block>:</block>
+  <block id="e56f72be69020404183f694aed8e176b" category="open-title">RHEL 9.6</block>
+  <block id="a9fad8f7f132c825d2aa4c9285fb6f84" category="paragraph">Altere<block ref="7b6d85eaafedeee6d733437bf856da7e" prefix=" " category="inline-code"></block> para<block ref="f63d19812a9885e12a84d9c2748b701f" prefix=" " category="inline-code"></block>:</block>
+  <block id="8a76661c9500958b8ad0818090de4740" category="paragraph">Os exemplos de saída a seguir mostram um namespace hospedado em um controlador ONTAP de dois nós para os sistemas AFF, FAS e ASA e um sistema ASA com NVMe/FC.</block>
+  <block id="ff1e473600a5b3cd852432e72ade1b11" category="paragraph">Os exemplos de saída a seguir mostram um namespace hospedado em um controlador ONTAP de dois nós para sistemas AFF, FAS e ASA e sistemas ASA com NVMe/TCP.</block>
+  <block id="e67f166a4c6ab64575beafed2d1018da" category="paragraph"><block ref="1d871fa88754498eb3c93e5a73370e81" category="inline-link-macro-rx"></block> <block ref="98cde0f298ea633cfeb88af14a1c9aa9" category="inline-link-macro-rx"></block></block>
+  <block id="ba9e0cfa3efc382ccd2e0d5bebbc77f9" category="summary">É possível configurar o NVMe sobre Fibre Channel (NVMe/FC) em hosts que executam Windows Server 2012 R2 para operar com namespaces do ONTAP.</block>
+  <block id="a64cf4aa4ebe390d3c49afcdb4071013" category="summary">É possível configurar NVMe sobre Fibre Channel (NVMe/FC) em hosts que executam Windows Server 2016 para operar com namespaces do ONTAP.</block>
+  <block id="24d704f8a7bd21d9ff21d8245c916072" category="summary">Você pode configurar NVMe over Fibre Channel (NVMe/FC) em hosts que executam o Windows Server 2019 para operar com namespaces do ONTAP.</block>
+  <block id="95647bc5c51bb9d54e8e2a3ed973cae0" category="summary">É possível configurar o NVMe sobre Fibre Channel (NVMe/FC) em hosts que executam Windows Server 2022 para operar com os namespaces do ONTAP.</block>
+  <block id="e2394397c76bfb1826c11c873154b1a9" category="summary">Configuração de host NVMe/FC para o Windows Server 2025 com namespaces do ONTAP.</block>
+  <block id="1df3e24f3b842b072224fecdb054876d" category="paragraph">É possível configurar o NVMe sobre Fibre Channel (NVMe/FC) em hosts que executam Windows Server 2025 para operar com namespaces do ONTAP.</block>
 </blocks>

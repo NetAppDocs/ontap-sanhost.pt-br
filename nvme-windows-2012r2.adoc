@@ -2,7 +2,7 @@
 sidebar: sidebar 
 permalink: nvme-windows-2012r2.html 
 keywords: nvme, windows, enterprise 
-summary: 'Você pode configurar o NVMe em Fibre Channel (NVMe/FC) em hosts que executam o Windows Server 2012 R2 para operação com LUNs ONTAP.' 
+summary: 'É possível configurar o NVMe sobre Fibre Channel (NVMe/FC) em hosts que executam Windows Server 2012 R2 para operar com namespaces do ONTAP.' 
 ---
 = Configurar o Windows Server 2012 R2 com NVMe/FC para ONTAP
 :hardbreaks:
@@ -16,7 +16,7 @@ summary: 'Você pode configurar o NVMe em Fibre Channel (NVMe/FC) em hosts que e
 
 
 [role="lead"]
-Você pode configurar o NVMe em Fibre Channel (NVMe/FC) em hosts que executam o Windows Server 2012 R2 para operação com LUNs ONTAP.
+É possível configurar o NVMe sobre Fibre Channel (NVMe/FC) em hosts que executam Windows Server 2012 R2 para operar com namespaces do ONTAP.
 
 .Sobre esta tarefa
 Você pode usar o suporte a seguir com a configuração de host NVMe/FC para Windows 2012 R2. Você também deve rever as limitações conhecidas antes de iniciar o processo de configuração.
@@ -97,7 +97,7 @@ O MPIO toma conhecimento dos dispositivos NVMe, que são visíveis no gerenciame
 ** PDORemovedPeriod: *130*
 
 
-. Selecione a Política MPIO *Round Robin with Subset*.
+. Selecione a política MPIO *Least Queue Depth*.
 . Altere os valores do registo:
 +
 [listing]
