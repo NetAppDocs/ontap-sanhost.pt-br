@@ -2357,8 +2357,6 @@
   <block id="63c3f0dce3adfd21858e4906af8b540e" category="cell">O nó ONTAP não está operacional quando o protocolo NVMe/FC é usado com a versão do ONTAP 9.9.1</block>
   <block id="75fe6ffd14185a732fe5c93e3655894f" category="cell">ONTAP 9.9.1 introduziu suporte para o comando "abort" do NVMe. Quando ONTAP recebe o comando "abort" para abortar um comando NVMe fundido que está aguardando seu comando correspondente, ocorre uma interrupção no nó do ONTAP. O problema é percebido apenas em hosts que utilizam comandos NVMe fundidos (por exemplo, ESX) e transporte Fibre Channel (FC).</block>
   <block id="8f0a705220613d95434cdb5a4fcab23b" category="paragraph">As máquinas virtuais Linux executando vSphere 8.x e posteriores e usando adaptadores NVMe virtuais (vNVMe) encontram um erro de E/S porque a operação de repetição do vNVMe está desativada por padrão. Para evitar interrupções em máquinas virtuais Linux com kernels mais antigos durante uma falha de todos os caminhos (APD) ou uma carga de E/S intensa, a VMware introduziu um parâmetro configurável "VSCSIDisableNvmeRetry" para desativar a operação de repetição do vNVMe.</block>
-  <block id="439f9f6575b13433a06a0706d7693a1a" category="list-text">A partir do RHEL 10.1, a política de iopolicy padrão é queue-depth.</block>
-  <block id="729803330c2c3ddc5602fa6a32ed6680" category="paragraph">O exemplo de saída a seguir mostra um namespace hospedado em um controlador ONTAP de dois nós para sistemas AFF, FAS e ASA e sistema ASA r2 com NVMe/FC.</block>
   <block id="457f54f6cefd10b25a3bedd3ee0e4fa3" category="example-title">Exibir exemplos de saída de AFF, FAS e ASA</block>
   <block id="4cbc3c8523dd8f70db284b7defb44454" category="paragraph">O exemplo de saída a seguir mostra um namespace hospedado em um controlador ONTAP de dois nós para sistemas AFF, FAS e ASA e sistemas ASA r2 com NVMe/TCP.</block>
   <block id="88694bea2b4bb7ab31183cf89c0abc9a" category="open-title">Host Oracle Linux</block>
@@ -2419,7 +2417,6 @@
   <block id="7fdeebee493b9a3e417668ecac67c728" category="paragraph">Os recursos suportados para configuração de host com NVMe over Fabrics (NVMe-oF) variam de acordo com a versão do ONTAP e do Oracle Linux.</block>
   <block id="b4979b8a9257fbc55c7cf680ad6bbf80" category="cell">NVMe/FC e NVMe/TCP relatam todos os caminhos otimizados em sistemas ASA r2</block>
   <block id="11b1dc19c767a0b45a9e30a60b2b5afc" category="paragraph">Os recursos suportados para configuração de host com NVMe over Fabrics (NVMe-oF) variam de acordo com a versão do ONTAP e do Proxmox.</block>
-  <block id="25aca67f3cb7f286630b231a00c56019" category="paragraph">No RHEL 10.0, a iopolicy padrão é round-robin, mas queue-depth está disponível como uma opção configurável. Se você estiver usando o RHEL 10.0, pode alterar a iopolicy para queue-depth modificando o arquivo de regras do udev.</block>
   <block id="60b443dae63268022d6d8cb29a7515ea" category="paragraph">Os recursos suportados para configuração de host com NVMe over Fabrics (NVMe-oF) variam de acordo com a versão do ONTAP e do RHEL.</block>
   <block id="c5b4acb51d8f8e0f3d63059f404108e9" category="paragraph">Os recursos suportados para configuração de host com NVMe over Fabrics (NVMe-oF) variam de acordo com a versão do ONTAP e do Rocky Linux.</block>
   <block id="f5d5b6b76188147e08fc97838c63aedb" category="paragraph">Os recursos suportados para configuração de host com NVMe over Fabrics (NVMe-oF) variam de acordo com a versão do ONTAP e do SUSE Linux Enterprise Server.</block>
@@ -2484,7 +2481,6 @@
   <block id="e6b48bcfb6f38c19b1d9f9b46825750b" category="doc">Configure o Windows Server 2019 com NVMe/FC para o storage ONTAP</block>
   <block id="054bbd1c65edaf2cf2b1789f41c702f0" category="doc">Saiba mais sobre configurações de host SAN para o storage do ONTAP</block>
   <block id="2b965faf8670edf168c87cc3e4cd7f22" category="doc">Solução de problemas de NVMe-oF com storage ONTAP em hosts Linux</block>
-  <block id="108d95e5dc2ef949553c9a0fafc69b42" category="sidebar">Saiba mais sobre o SAN Tollkit</block>
   <block id="99d9fff5cb102bc1af76475056d30628" category="sidebar">Aprenda sobre a configuração de FCP e iSCSI</block>
   <block id="2577436e0a1529b400f7af13bf054dd3" category="sidebar">Saiba mais sobre a configuração de NVMe-oF</block>
   <block id="e00f09f4cda9392c891c49988b80edc8" category="sidebar">SLES-FCP</block>
@@ -2561,4 +2557,10 @@
   <block id="95647bc5c51bb9d54e8e2a3ed973cae0" category="summary">É possível configurar o NVMe sobre Fibre Channel (NVMe/FC) em hosts que executam Windows Server 2022 para operar com os namespaces do ONTAP.</block>
   <block id="e2394397c76bfb1826c11c873154b1a9" category="summary">Configuração de host NVMe/FC para o Windows Server 2025 com namespaces do ONTAP.</block>
   <block id="1df3e24f3b842b072224fecdb054876d" category="paragraph">É possível configurar o NVMe sobre Fibre Channel (NVMe/FC) em hosts que executam Windows Server 2025 para operar com namespaces do ONTAP.</block>
+  <block id="1d630254d2c5367f0b0576a10d6ac199" category="paragraph">A iopolicy padrão depende da versão do RHEL 10.x:</block>
+  <block id="308de3ecc72ccc9e836a5545898b655d" category="list-text">A partir do RHEL 10.1, a política de E/S padrão é<block ref="f63d19812a9885e12a84d9c2748b701f" prefix=" " category="inline-code"></block>.</block>
+  <block id="b67eadb59a4160d817c30976cc35992c" category="list-text">No RHEL 10.0, a iopolicy padrão é<block ref="7b6d85eaafedeee6d733437bf856da7e" prefix=" " category="inline-code"></block>, mas<block ref="f63d19812a9885e12a84d9c2748b701f" prefix=" " category="inline-code"></block> está disponível como uma opção configurável.</block>
+  <block id="58e3e8e4b74968595e295f10fb7ee4c0" category="listing-title">RHEL 10.1 e versões posteriores</block>
+  <block id="f50ad339a2fcf7aedfe431f3ae3ef107" category="listing-title">RHEL 10.0</block>
+  <block id="8b6ddde590b02c9283e66c1085fa1c89" category="admonition">A iopolicy padrão para o RHEL 10.1 e versões posteriores é<block ref="f63d19812a9885e12a84d9c2748b701f" prefix=" " category="inline-code"></block>. A iopolicy padrão para o RHEL 10.0 é<block ref="7b6d85eaafedeee6d733437bf856da7e" prefix=" " category="inline-code"></block>.</block>
 </blocks>
